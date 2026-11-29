@@ -183,3 +183,10 @@
 - 12:45 strawberry tart with "Would you still eat it?" (worked for cherry pie and shortcake); 19:45 raspberry macaron with "What should I cut next?" (comment driver).
 - First renders: the tart top looked like red polka dots on white and the fluted sides like a wicker basket; now larger overlapping strawberry slices with darker edges and highlights, smoother shortbread sides. The macaron filling band was mottled; now a clean cream band with a red jam stripe and wider ruffled feet. Both re-rendered from the cached simulation.
 - Cleanup: crepecake and redcabbage sent, removed from uploads.
+
+## 2026-11-29
+- Nothing scheduled for today and no unused project left, so built two new projects: strawberry trifle (from strawberrytart box: jam soaked sponge, ruby strawberry jelly with fruit pieces, yellow custard, whipped cream, strawberry halves on top, layers visible on the sides) and giant peppermint candy (project candycane, from salami log: glossy white peppermint with spiral red stripes, cut face shows red stripes reaching in from the rim like a pinwheel).
+- Metrics fresh (2026-11-29 07:37 UTC). Strawberry tart 3800 after ~20h (best early pace so far). Fully counted: cherry pie 3581, sushi 3486, sando 1412. Weak: crepe cake 187 and red cabbage 225 after ~44h, pizza 256, cranberry 645; macaron 295 after ~13h. The last five evening posts all stayed under 700, the noon posts with a red top keep winning.
+- So the red topped layered dessert goes to 12:45 with "Would you still eat it?" (worked for tart and cherry pie); the peppermint candy is a new shape, strongly red and white and timely for the Christmas season, at 19:45 with "What should I cut next?" (comment driver).
+- First renders: the trifle looked right; the peppermint candy showed moire rings during the dense cuts (the salami template had no dense grid fade), now fades the grid lines, re-rendered from the cached simulation. The log came out short and boxy, so the caption says giant peppermint candy instead of candy cane.
+- Cleanup: strawberrytart and macaron sent, removed from uploads.
