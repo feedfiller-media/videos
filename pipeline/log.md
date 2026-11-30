@@ -190,3 +190,10 @@
 - So the red topped layered dessert goes to 12:45 with "Would you still eat it?" (worked for tart and cherry pie); the peppermint candy is a new shape, strongly red and white and timely for the Christmas season, at 19:45 with "What should I cut next?" (comment driver).
 - First renders: the trifle looked right; the peppermint candy showed moire rings during the dense cuts (the salami template had no dense grid fade), now fades the grid lines, re-rendered from the cached simulation. The log came out short and boxy, so the caption says giant peppermint candy instead of candy cane.
 - Cleanup: strawberrytart and macaron sent, removed from uploads.
+
+## 2026-11-30
+- Nothing scheduled for today and no unused project left, so built two new box projects from strawberrytart: linzer torte (nutty spiced shortcrust base and rim, thick raspberry jam with seeds, diagonal pastry lattice with powdered sugar on a glossy red top) and raspberry panna cotta (silky vanilla cream with specks, ruby raspberry jelly top and a thin jelly ribbon, raspberries on top).
+- Metrics fresh (2026-11-30 06:38 UTC). Strawberry trifle 2656 after ~20h (second best early pace after the tart). Fully counted: strawberry tart 3818, cherry pie 3582, sushi 3488. Weak: macaron 295, red cabbage 225, crepe cake 187, pizza 256; candy cane 390 after ~13h. The evening slot stays weak (last six under 700), noon posts with a red top keep winning.
+- So the red topped layered dessert again goes to 12:45: linzer torte with "Would you still eat it?" (worked for tart, cherry pie, trifle). The panna cotta is a new soft substance with a red jelly top at 19:45 with "What should I cut next?" (comment driver).
+- Cleanup: trifle and candycane sent, removed from uploads.
+- First renders: the linzer torte looked right; the panna cotta raspberries read like speaker grilles (flat dot grid), now rounded berries with drupelets in rings and darker gaps, re-rendered from the cached simulation.
