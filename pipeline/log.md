@@ -197,3 +197,9 @@
 - So the red topped layered dessert again goes to 12:45: linzer torte with "Would you still eat it?" (worked for tart, cherry pie, trifle). The panna cotta is a new soft substance with a red jelly top at 19:45 with "What should I cut next?" (comment driver).
 - Cleanup: trifle and candycane sent, removed from uploads.
 - First renders: the linzer torte looked right; the panna cotta raspberries read like speaker grilles (flat dot grid), now rounded berries with drupelets in rings and darker gaps, re-rendered from the cached simulation.
+
+## 2026-12-01
+- Nothing scheduled for today and no unused project left, so built two new projects: strawberry mille-feuille (from linzer box: three flaky golden puff pastry layers, vanilla custard with strawberry halves, white fondant top with bold red chevron feathering) and tamarillo (from plum, egg shape: glossy deep red skin with green cap, orange red flesh, two seed chambers of dark crimson jelly with black seeds).
+- Metrics fresh (2026-12-01 05:39 UTC). Fully counted: strawberry tart 3829, trifle 2885, cherry pie 3583. Linzer torte 1590 after ~20h (behind tart and trifle at the same age, still clearly above the evening posts). Weak: panna cotta 226 after ~13h, candy cane 401, macaron 295, red cabbage 225, crepe cake 187.
+- Red top layered desserts keep carrying the noon slot, so the mille-feuille gets a red and white top at 12:45 with "Would you still eat it?". The evening slot is weak for desserts and sweets; the last strong evenings were red meat and red fruit, so 19:45 tries a new bold red fruit (tamarillo, curiosity factor) with "Which fruit should be next?" (comment driver, not used for a while).
+- First renders: the mille-feuille looked right; the tamarillo skin showed moire rings during the dense cuts (the plum template had no dense grid fade), now fades the grid lines, re-rendered from the cached simulation.
