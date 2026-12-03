@@ -210,3 +210,9 @@
 - Noon goes back to the strongest pattern (layered dessert with red strawberries, like tart and trifle) with "Would you still eat it?". Evening tries a cured meat sausage again, the salami look that worked, with "What should I cut next?" (comment driver).
 - First renders: the tiramisu looked right; the mortadella showed too few small fat cubes on the end faces, now more and larger cubes and more pistachios, re-rendered from the cached simulation.
 - Cleanup: millefeuille and tamarillo sent, removed from uploads.
+
+## 2026-12-03
+- Nothing scheduled for today and no unused project left, so built two new projects: chorizo (from mortadella log: deep paprika red coarse meat with irregular white pink fat chunks and dark pepper flecks, wrinkled dark red casing with light bloom) and black forest cake (from trifle box: dark chocolate sponge with cherry soak, cream layer with whole cherries, second sponge, whipped cream, glossy dark red cherries and chocolate shavings on top).
+- Metrics from 2026-12-03 03:41 UTC. Fully counted: strawberry tart 3843, cherry pie 3583, trifle 2897, linzer torte 2431. Desserts are fading: mille-feuille 249 and tamarillo 228 after ~44h, tiramisu only 183 after ~16h. Mortadella 662 after ~9h is the best early evening signal in two weeks (salami later reached 3238).
+- First renders: black forest cake looked right; the chorizo casing read like glossy red plastic, now matte, darker and wrinkled with more visible fat chunks inside, re-rendered from the cached simulation.
+- So the cured red sausage line moves to the stronger 12:45 slot: chorizo with "Would you still eat it?". 19:45 gets a strongly red cherry topped cake with a seasonal look (black forest, closest to cherry pie 3583) with "What should I cut next?" (comment driver).
