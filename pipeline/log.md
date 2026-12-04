@@ -217,3 +217,8 @@
 - First renders: black forest cake looked right; the chorizo casing read like glossy red plastic, now matte, darker and wrinkled with more visible fat chunks inside, re-rendered from the cached simulation.
 - So the cured red sausage line moves to the stronger 12:45 slot: chorizo with "Would you still eat it?". 19:45 gets a strongly red cherry topped cake with a seasonal look (black forest, closest to cherry pie 3583) with "What should I cut next?" (comment driver).
 - Extra on Kevin's request (new crazy shapes and objects): built planet earth (from jawbreaker sphere: blue oceans, green and brown continents, polar caps, clouds; inside rocky crust, glowing red orange mantle, molten outer core, white hot inner core) and disco ball (from jawbreaker sphere: tilted mirror tiles with coloured party light reflections, inside white polystyrene foam). Rendered and scheduled for 2026-12-04 12:45 (earth, "What should I cut next?") and 19:45 (disco ball, "Satisfying or not?"). Both looked right on the first render.
+
+## 2026-12-04
+- Both posts for today were already scheduled yesterday (earth 12:45, disco ball 19:45), so no new build, analysis and cleanup only.
+- Metrics from 2026-12-04 02:42 UTC. Mortadella 3740 after ~32h (best evening post so far, above salami). Chorizo 1729 after ~15h (tiramisu had 183 at the same age), so the cured red sausage line keeps working. Black forest cake 257 after ~8h, weak early signal like the other evening desserts. Mille-feuille 249, tamarillo 231, tiramisu 187 stay weak.
+- Cleanup: chorizo and black forest cake sent, removed from uploads.

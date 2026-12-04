@@ -6296,5 +6296,211 @@
         "shares": 1
       }
     ]
+  },
+  {
+    "fetchedAt": "2026-12-04T07:45:00Z",
+    "note": "Daily run 2026-12-04 Berlin (already scheduled, analysis only). Views keep highest known value. Buffer metrics updated 2026-12-04T02:42:19.600Z",
+    "posts": [
+      {
+        "postId": "6b1129f4cbc9519dfb781751",
+        "sentAt": "2026-12-03T18:46:57.200Z",
+        "fruit": "blackforestcake",
+        "endQuestion": "black forest cake \ud83c\udf52 What should I cut next?",
+        "views": 257,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b1129f35379990fe747ff01",
+        "sentAt": "2026-12-03T11:46:49.315Z",
+        "fruit": "chorizo",
+        "endQuestion": "chorizo \ud83c\udf36 Would you still eat it?",
+        "views": 1729,
+        "likes": 19,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b0fd816e9d5f2ddc40c30b5",
+        "sentAt": "2026-12-02T18:46:58.263Z",
+        "fruit": "mortadella",
+        "endQuestion": "mortadella \ud83c\udf56 What should I cut next?",
+        "views": 3740,
+        "likes": 43,
+        "comments": 2,
+        "shares": 2
+      },
+      {
+        "postId": "6b0fd4d888d9be09f5d66394",
+        "sentAt": "2026-12-02T11:46:50.372Z",
+        "fruit": "tiramisu",
+        "endQuestion": "strawberry tiramisu \ud83c\udf53 Would you still eat it?",
+        "views": 187,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b0e869f7628ef4d328127bd",
+        "sentAt": "2026-12-01T18:46:57.093Z",
+        "fruit": "tamarillo",
+        "endQuestion": "tamarillo \u2764\ufe0f Which fruit should be next?",
+        "views": 231,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b0e869e07d68f03b28f519a",
+        "sentAt": "2026-12-01T11:46:55.987Z",
+        "fruit": "millefeuille",
+        "endQuestion": "strawberry mille-feuille \ud83c\udf53 Would you still eat it?",
+        "views": 249,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b0d35ee15035160ec16c371",
+        "sentAt": "2026-11-30T18:47:08.918Z",
+        "fruit": "pannacotta",
+        "endQuestion": "raspberry panna cotta \ud83c\udf6e What should I cut next?",
+        "views": 238,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b0d325dc1f25bc8653331ef",
+        "sentAt": "2026-11-30T11:46:47.953Z",
+        "fruit": "linzertorte",
+        "endQuestion": "linzer torte \ud83e\udd67 Would you still eat it?",
+        "views": 2434,
+        "likes": 25,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b0be6415d138ae0a850090b",
+        "sentAt": "2026-11-29T18:47:04.965Z",
+        "fruit": "candycane",
+        "endQuestion": "giant peppermint candy \ud83c\udf6c What should I cut next?",
+        "views": 404,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b0be28a6c638cc069a05feb",
+        "sentAt": "2026-11-29T11:46:52.912Z",
+        "fruit": "trifle",
+        "endQuestion": "strawberry trifle \ud83c\udf53 Would you still eat it?",
+        "views": 2897,
+        "likes": 24,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b0a921451953b455937d62c",
+        "sentAt": "2026-11-28T18:46:52.810Z",
+        "fruit": "macaron",
+        "endQuestion": "raspberry macaron \ud83d\udc97 What should I cut next?",
+        "views": 297,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b0a9214c84d4c572b4924ea",
+        "sentAt": "2026-11-28T11:46:49.358Z",
+        "fruit": "strawberrytart",
+        "endQuestion": "strawberry tart \ud83c\udf53 Would you still eat it?",
+        "views": 3847,
+        "likes": 53,
+        "comments": 4,
+        "shares": 0
+      },
+      {
+        "postId": "6b09466d049983dcfba36ed4",
+        "sentAt": "2026-11-27T18:46:50.920Z",
+        "fruit": "redcabbage",
+        "endQuestion": "red cabbage \ud83e\udd6c What should I cut next?",
+        "views": 226,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b09466c062ed764a8fcab0d",
+        "sentAt": "2026-11-27T11:45:58.483Z",
+        "fruit": "crepecake",
+        "endQuestion": "strawberry crepe cake \ud83c\udf53 Rate this from 1 to 10",
+        "views": 188,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b07f524d96a331f4a75d031",
+        "sentAt": "2026-11-26T18:47:05.893Z",
+        "fruit": "pizza",
+        "endQuestion": "deep dish pizza \ud83c\udf55 What should I cut next?",
+        "views": 257,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b07f5227cb39d7aa36447e0",
+        "sentAt": "2026-11-26T11:47:15.050Z",
+        "fruit": "fruitsando",
+        "endQuestion": "strawberry sando \ud83c\udf53 Would you try this?",
+        "views": 1426,
+        "likes": 16,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b06a14722dfb7833a954443",
+        "sentAt": "2026-11-25T18:46:58.064Z",
+        "fruit": "cranberrysauce",
+        "endQuestion": "cranberry sauce \ud83e\udd83 What should I cut next?",
+        "views": 650,
+        "likes": 4,
+        "comments": 2,
+        "shares": 0
+      },
+      {
+        "postId": "6b06a147b6204bca46df7647",
+        "sentAt": "2026-11-25T11:47:03.805Z",
+        "fruit": "cherrypie",
+        "endQuestion": "cherry pie \ud83c\udf52 Would you still eat it?",
+        "views": 3583,
+        "likes": 33,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b0551682acbde8befbb82eb",
+        "sentAt": "2026-11-24T18:47:08.170Z",
+        "fruit": "ham",
+        "endQuestion": "honey glazed ham \ud83c\udf56 What should I cut next?",
+        "views": 344,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b055168c2cc76a6ce67e7e1",
+        "sentAt": "2026-11-24T11:47:02.015Z",
+        "fruit": "sushi",
+        "endQuestion": "sushi roll \ud83c\udf63 Would you try this?",
+        "views": 3491,
+        "likes": 31,
+        "comments": 0,
+        "shares": 0
+      }
+    ]
   }
 ]
