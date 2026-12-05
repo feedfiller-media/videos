@@ -222,3 +222,10 @@
 - Both posts for today were already scheduled yesterday (earth 12:45, disco ball 19:45), so no new build, analysis and cleanup only.
 - Metrics from 2026-12-04 02:42 UTC. Mortadella 3740 after ~32h (best evening post so far, above salami). Chorizo 1729 after ~15h (tiramisu had 183 at the same age), so the cured red sausage line keeps working. Black forest cake 257 after ~8h, weak early signal like the other evening desserts. Mille-feuille 249, tamarillo 231, tiramisu 187 stay weak.
 - Cleanup: chorizo and black forest cake sent, removed from uploads.
+
+## 2026-12-05
+- Nothing scheduled for today and no unused project left, so built two new projects from the chorizo log: pepperoni (bright red orange fine cured meat with many small fat specks and pepper flecks, smooth dark red oily casing) and roast beef (dark seared crust with herbs and pepper, thin grey brown rim, rosy pink to deep red juicy centre with fibres).
+- Metrics from 2026-12-05 07:42 UTC. Fully counted: mortadella 3757 (best evening), chorizo 3138, strawberry tart 3856. Weak early: planet earth 315 and disco ball 283 after ~13 to 20h, the new object shapes did not catch on; black forest cake 270.
+- Red meat inside keeps winning (bacon, wagyu, salami, mortadella, chorizo all above 3000), so both slots go to new red meats: pepperoni at 12:45 with "Would you still eat it?" (chorizo line), roast beef at 19:45 with "What should I cut next?" (comment driver, mortadella slot).
+- First renders: roast beef looked right; the pepperoni casing was too bright and streaky (read like a plain red block), now darker red brown with light specks and less shine, re-rendered from the cached simulation.
+- Cleanup: earth and disco ball sent, removed from uploads.
