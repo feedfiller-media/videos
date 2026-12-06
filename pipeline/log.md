@@ -229,3 +229,8 @@
 - Red meat inside keeps winning (bacon, wagyu, salami, mortadella, chorizo all above 3000), so both slots go to new red meats: pepperoni at 12:45 with "Would you still eat it?" (chorizo line), roast beef at 19:45 with "What should I cut next?" (comment driver, mortadella slot).
 - First renders: roast beef looked right; the pepperoni casing was too bright and streaky (read like a plain red block), now darker red brown with light specks and less shine, re-rendered from the cached simulation.
 - Cleanup: earth and disco ball sent, removed from uploads.
+
+## 2026-12-06
+- Nothing scheduled for today and no unused project left, so built two new projects from the meat logs: giant crab stick (from pepperoni: white fibrous surimi rolled in spiral layers, bright red orange top layer fading to white underneath) and pastrami (from roast beef: near black pepper and coriander crust, dark red smoke ring, deep rosy red cured brisket with fat seams).
+- Metrics from 2026-12-06 00:44 UTC. Roast beef 904 after ~6h (best early evening signal, mortadella had 662 at ~9h). Pepperoni 514 after ~13h, weaker than chorizo (1729 at ~15h). Fully counted: mortadella 3765, chorizo 3146; earth 324 and disco ball 296 stay weak.
+- Red meat inside still carries, so pastrami (closest to roast beef) goes to 19:45 with "What should I cut next?" (comment driver, same slot pattern as roast beef and mortadella). 12:45 tries a new bold red and white food with a curiosity factor: giant crab stick with "Would you still eat it?".
