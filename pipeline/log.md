@@ -241,3 +241,9 @@
 - Red meat and bold red curiosity foods keep winning, so 12:45 gets a giant hot dog (crab stick line, familiar food in giant form) with "Could you eat all of it?" for variety, 19:45 gets prime rib (closest to roast beef and pastrami) with "What should I cut next?" (comment driver).
 - First renders: hot dog grill marks were too dense (read like stripes), now a few wider softer marks; prime rib crust looked like a bread loaf, now a glossy dark mahogany seared crust with herbs, pepper and salt. Both re-rendered from the cached simulation. Scheduled 12:45 and 19:45.
 - Cleanup: crab stick and pastrami sent, removed from uploads.
+
+## 2026-12-08
+- Nothing scheduled for today and no unused project left, so built two new projects: giant lobster tail (from crab stick: glossy bright red orange segmented shell with dark speckles and a pale underside, inside white flaky meat with red orange membrane streaks under the shell) and corned beef (from pastrami: cooked pink brown outside with creamy fat cap, mustard seeds and pepper, inside bright cured pink red brisket with white fat seams).
+- Metrics from 2026-12-08 03:54 UTC. Fully counted: pastrami 3482, crab stick 3623, roast beef 3679. Weak early: giant hot dog 218 after ~16h (crab stick had 3593 at ~12h) and prime rib 292 after ~9h (roast beef 904 at ~6h); pepperoni 520 stays weak.
+- Bold red and white seafood curiosity (crab stick) and cured pink red sliced meats (pastrami, mortadella) are the strongest recent lines, so 12:45 gets giant lobster tail with "Would you still eat it?" (crab stick pattern) and 19:45 gets corned beef with "What should I cut next?" (comment driver, pastrami slot).
+- First renders: lobster tail looked right; corned beef fat cap covered the whole top and read like a white bread loaf, now a thin cap only on the very top with a redder pink brown surface, re-rendered from the cached simulation.
