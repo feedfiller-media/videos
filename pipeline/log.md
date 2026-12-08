@@ -247,3 +247,4 @@
 - Metrics from 2026-12-08 03:54 UTC. Fully counted: pastrami 3482, crab stick 3623, roast beef 3679. Weak early: giant hot dog 218 after ~16h (crab stick had 3593 at ~12h) and prime rib 292 after ~9h (roast beef 904 at ~6h); pepperoni 520 stays weak.
 - Bold red and white seafood curiosity (crab stick) and cured pink red sliced meats (pastrami, mortadella) are the strongest recent lines, so 12:45 gets giant lobster tail with "Would you still eat it?" (crab stick pattern) and 19:45 gets corned beef with "What should I cut next?" (comment driver, pastrami slot).
 - First renders: lobster tail looked right; corned beef fat cap covered the whole top and read like a white bread loaf, now a thin cap only on the very top with a redder pink brown surface, re-rendered from the cached simulation.
+- Scheduled 12:45 and 19:45, both scheduled in Buffer with video length detected. Cleanup: hot dog and prime rib sent, removed from uploads.
