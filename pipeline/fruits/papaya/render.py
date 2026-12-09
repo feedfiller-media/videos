@@ -100,16 +100,18 @@ void main(){
     // papaya inside
     col = morta(ps, hb, spec); hk = 0.0007; gloss = 70.0;
   } else {
-    // papaya skin: smooth waxy golden orange, faint green streaks running lengthwise near the ends, fine freckles
+    // papaya skin: smooth glossy skin, green ripening to golden orange, clear lengthwise green streaks, green towards the ends
     float wr = fbm(ps*vec3(1.5,4.0,4.0));
     float wk = fbm(ps*30.0);
-    vec3 cas = mix(vec3(1.00,0.62,0.12), vec3(0.96,0.50,0.10), wr);
-    float streak = smoothstep(0.55, 0.80, fbm(vec3(ps.x*1.2, ps.y*9.0, ps.z*9.0)+2.0)) * smoothstep(0.35, 0.85, abs(ps.x));
-    cas = mix(cas, vec3(0.45,0.58,0.15), streak*0.75);
+    vec3 cas = mix(vec3(1.00,0.64,0.14), vec3(0.97,0.52,0.10), wr);
+    float streak = smoothstep(0.50, 0.62, fbm(vec3(ps.x*0.8, ps.y*7.0, ps.z*7.0)+2.0));
+    float endg = smoothstep(0.45, 0.85, abs(ps.x) + 0.2*(wr-0.5));
+    float g = clamp(max(streak, endg*0.9), 0.0, 1.0);
+    cas = mix(cas, mix(vec3(0.30,0.50,0.10), vec3(0.48,0.62,0.16), wk), g*0.9);
     float spk = smoothstep(0.84, 0.90, fbm(ps*120.0 + 5.0));
-    col = mix(cas, vec3(0.60,0.35,0.08), spk*0.35);
+    col = mix(cas, vec3(0.60,0.35,0.08), spk*0.3);
     float net = 0.0; float bloom = 0.0;
-    hb = 0.15*(wk-0.5); hk = 0.0006;
+    hb = 0.12*(wk-0.5); hk = 0.0005;
     spec = 1.1; gloss = 70.0;
     float endw = smoothstep(0.83, 0.88, abs(ps.x));
     if(endw > 0.0){
