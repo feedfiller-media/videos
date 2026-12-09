@@ -248,3 +248,9 @@
 - Bold red and white seafood curiosity (crab stick) and cured pink red sliced meats (pastrami, mortadella) are the strongest recent lines, so 12:45 gets giant lobster tail with "Would you still eat it?" (crab stick pattern) and 19:45 gets corned beef with "What should I cut next?" (comment driver, pastrami slot).
 - First renders: lobster tail looked right; corned beef fat cap covered the whole top and read like a white bread loaf, now a thin cap only on the very top with a redder pink brown surface, re-rendered from the cached simulation.
 - Scheduled 12:45 and 19:45, both scheduled in Buffer with video length detected. Cleanup: hot dog and prime rib sent, removed from uploads.
+
+## 2026-12-09
+- Nothing scheduled for today and no unused project left, so built two new projects from pastrami: papaya (glossy green to yellow orange skin, vivid red orange flesh, hollow centre full of glossy black seeds) and spicy coppa (bright red orange paprika coating, deep ruby red cured meat with white marbled fat veins).
+- Metrics from 2026-12-08 21:47 UTC. Fully counted: pastrami 3501, crab stick 3627, roast beef 3692. Weak: giant hot dog 219, prime rib 316 (both past 24h, flat). Early: lobster tail 643 after ~10h (crab stick far higher), corned beef 285 after ~3h (too early).
+- Bold red cured meat stays the strongest line, so 19:45 gets spicy coppa (reddest outside of all meats so far) with "What should I cut next?" (comment driver). 12:45 tries a recognisable fruit with a striking inside (red orange flesh plus black seeds) with "Which fruit should be next?" to retest fruit after the weak hot dog and prime rib lunch slots.
+- First renders: coppa looked right; papaya skin was blotchy yellow and green and read like a sponge, now a smooth waxy golden orange skin with faint green streaks only near the ends, re-rendered from the cached simulation.
