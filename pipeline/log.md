@@ -288,3 +288,5 @@
 - Metrics from 2026-12-13 16:52 UTC. Fully counted: papaya 3855, cantaloupe 1324. Weak: brisket 268, pancetta 284, guava 209, bresaola 210, mango 162. Early: persimmon 59 after ~5h (mango had 153 at ~6h, weak), picanha not measured yet.
 - Both the meat line (only pastrami and roast beef strong, the last six weak) and the orange fruit line (mango, persimmon weak after papaya) have faded. The box shaped pink and red desserts were the most consistent run (cake, cheesecake, neapolitan, shortcake, strawberry tart all 3800 to 4600), so today goes back there.
 - 12:45 strawberry ice cream (closest to neapolitan 3994) with "What should I cut next?" (comment driver); 19:45 raspberry lamington, bright red outside with a surprising sponge and jam inside, with "Would you try this?" to test a new question for a less known treat.
+- First renders: strawberry ice cream looked right; lamington coconut was a fine grainy noise that read like granite, now larger white coconut flakes on a clearly raspberry red coat, re-rendered from the cached simulation.
+- Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: persimmon and picanha sent, removed from uploads.
