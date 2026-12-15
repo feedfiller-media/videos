@@ -290,3 +290,10 @@
 - 12:45 strawberry ice cream (closest to neapolitan 3994) with "What should I cut next?" (comment driver); 19:45 raspberry lamington, bright red outside with a surprising sponge and jam inside, with "Would you try this?" to test a new question for a less known treat.
 - First renders: strawberry ice cream looked right; lamington coconut was a fine grainy noise that read like granite, now larger white coconut flakes on a clearly raspberry red coat, re-rendered from the cached simulation.
 - Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: persimmon and picanha sent, removed from uploads.
+
+## 2026-12-15
+- Nothing scheduled for today and no unused project left, so built two new projects: giant cheeseburger (from lasagna: glossy sesame bun, lettuce, ketchup, thick tomato, melted cheese, beef patty as height layers) and christmas present cake (from red velvet: red dotted wrapping with a golden ribbon and a real 3D bow in extras.py, red and green sponge with white cream inside).
+- Metrics from 2026-12-14 16:00 UTC. Fully counted: cantaloupe 1327, papaya 3857. Weak: bresaola 212, mango 164, brisket 268. Early: picanha 289 after ~21h, persimmon 168 after ~28h, strawberry ice cream 251 after ~4h, lamington not measured yet. Most videos since papaya stop at the first test audience of about 200 to 300 views.
+- Today therefore goes for instant recognition instead of another variation of meat or fruit: the burger follows lasagna (4152, colourful savoury layers) at 12:45 with "Could you eat all of it?"; the present follows cake and red velvet (4614 and 3592), bright red and seasonal ten days before Christmas, at 19:45 with "What should I cut next?" (comment driver).
+- First renders: burger looked right; on the present the knife was almost hidden in the first frame and the bow ended up tipped over and half buried in the pile, now a wider camera angle (base_yaw 0.69) and a flatter bow landing, rendered again.
+- Scheduled 12:45 and 19:45 in Buffer. Cleanup: strawberry ice cream and lamington sent, removed from uploads. Buffer now needs the video uploaded with upload_asset (url) first, then create_post with the asset id.
