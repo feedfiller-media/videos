@@ -304,3 +304,4 @@
 - 12:45 follows burger and lasagna (colourful savoury layers everybody recognises) with the club sandwich and the same question that worked, "Could you eat all of it?". 19:45 is seasonal with a strong red and white inside like swiss roll and red velvet (3496 and 3592): yule log with "What should I cut next?" (comment driver).
 - New: single frames before the collapse (t below 20.7) render in seconds with `main_t.py test 0.04 4 10 17`, so the look was checked and corrected before the long run.
 - First renders: club sandwich looked right; on the yule log the random camera angle hid most of the red spiral, now base_yaw 0.85 and rendered again.
+- Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: burger and christmas present sent, removed from uploads.
