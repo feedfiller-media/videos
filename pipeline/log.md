@@ -305,3 +305,10 @@
 - New: single frames before the collapse (t below 20.7) render in seconds with `main_t.py test 0.04 4 10 17`, so the look was checked and corrected before the long run.
 - First renders: club sandwich looked right; on the yule log the random camera angle hid most of the red spiral, now base_yaw 0.85 and rendered again.
 - Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: burger and christmas present sent, removed from uploads.
+
+## 2026-12-17
+- Nothing scheduled for today and no unused project left, so built two new projects: giant burrito (from burger: rounded roll with toasted flour tortilla, open ends, filling of tomato, beef, rice, black beans, cheese, lettuce and corn chunks) and giant pancake stack (from burger: four fluffy pancakes with strawberries and cream between them, syrup drips, butter and real 3D strawberries in extras.py). geom.py now has one boxiness value per axis (`WK` tuple), so round stacks and rolls no longer look square.
+- Metrics from 2026-12-16 13:55 UTC. Giant cheeseburger 3827 after ~26h, club sandwich 1779 after ~2h (both clearly the best starts since papaya). Weak: christmas present 223, strawberry ice cream 278, lamington 256, picanha 290, persimmon 197, mango 174. Yule log not measured yet.
+- Big well known savoury dishes with colourful layers are the line that works now, so 12:45 gets the burrito with "Would you still eat it?" (crab stick question, after two days of "Could you eat all of it?"). 19:45 tries the same idea as a sweet dish with a lot of strawberry red (cake, shortcake and cheesecake were 4200 to 4600): pancake stack with "What should I cut next?" (comment driver).
+- First test frames (before the long run): burrito filling read like a mosaic and the roll was too square, strawberry slices on the pancakes were plain rectangles; all corrected before the full render, no re-render needed.
+- Scheduled 12:45 and 19:45 in Buffer. Cleanup: club sandwich and yule log sent, removed from uploads.
