@@ -326,3 +326,4 @@
 - 12:45 continues the big savoury food line with the bagel (red and orange salmon, purple onion) and "Would you still eat it?", which gave the burrito its 4418. 19:45 also gets a savoury dish instead of another dessert: crispy chicken sandwich with "What should I cut next?" (comment driver).
 - Test frames before the long run: bagel and brioche crust were too orange, darkened before the full render.
 - Renders checked (28.8 s with sound, knife in the first frame, cuts visible, layers readable, text readable): no re-render needed.
+- Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: italian sub and kebab sent, removed from uploads.
