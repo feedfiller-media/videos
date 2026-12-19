@@ -319,3 +319,10 @@
 - 12:45 gets the italian sub, the closest relative of club sandwich and burger (colourful savoury layers, red salami and tomato) with "Could you eat all of it?", which worked on both. 19:45 tests the kebab wrap, a well known savoury food with a very colourful filling instead of another sweet dessert, with "What should I cut next?" (comment driver).
 - Renders checked (28.8 s with sound, knife in the first frame, cuts visible, text readable): sub reads as a crusty roll with a colourful layer slit, kebab shows the colourful filling at the open end; no re-render needed.
 - Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: burrito and pancakes sent, removed from uploads.
+
+## 2026-12-19
+- Nothing scheduled for today and no unused project left, so built two new projects from burger (round stack): giant salmon bagel (bagel crust with everything seasoning, cream cheese, smoked salmon with pale fat lines, red onion rings, tomato, arugula) and giant crispy chicken sandwich (glossy brioche, pickles, thick fried chicken with craggy golden breading and white meat inside, spicy mayo, tomato, lettuce).
+- Metrics from 2026-12-18 11:57 UTC. Burrito 4418 after ~24h, now the best of the savoury line (club sandwich 4182, cheeseburger 3846 fully counted). Weak: pancakes 285 after ~17h, yule log 237, christmas present 235. Early: italian sub 64 after ~10 min, kebab not measured yet. Sweet desserts in the 19:45 slot keep stopping at about 250.
+- 12:45 continues the big savoury food line with the bagel (red and orange salmon, purple onion) and "Would you still eat it?", which gave the burrito its 4418. 19:45 also gets a savoury dish instead of another dessert: crispy chicken sandwich with "What should I cut next?" (comment driver).
+- Test frames before the long run: bagel and brioche crust were too orange, darkened before the full render.
+- Renders checked (28.8 s with sound, knife in the first frame, cuts visible, layers readable, text readable): no re-render needed.
