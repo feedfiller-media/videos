@@ -327,3 +327,9 @@
 - Test frames before the long run: bagel and brioche crust were too orange, darkened before the full render.
 - Renders checked (28.8 s with sound, knife in the first frame, cuts visible, layers readable, text readable): no re-render needed.
 - Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: italian sub and kebab sent, removed from uploads.
+
+## 2026-12-20
+- Nothing scheduled for today and no unused project left, so built two new projects: giant meatball sub (from sub: crusty roll, slit shows big minced meatballs in bright marinara under melted mozzarella with basil, sauce soaked crumb) and giant BLT sandwich (from clubsandwich: two toasted slices, thick wavy bacon, two layers of juicy tomato, crisp lettuce with pale ribs, mayo, cherry tomato pick).
+- Metrics from 2026-12-19 17:38 UTC. Italian sub 4118 after ~30h (savoury line in 12:45 now four hits in a row: burger 3855, club sandwich 4198, burrito 4461, sub 4118). Kebab 683 after ~23h, the best 19:45 result since 12-09 (desserts there stopped at about 250). Early: salmon bagel 492 after ~6h, chicken sandwich not measured yet.
+- 12:45 gets the meatball sub, the closest relative of the italian sub but with far more red (marinara) and "Could you eat all of it?", which worked on sub, burger and club sandwich. 19:45 keeps the savoury idea that lifted the kebab: BLT, red tomato and bacon layers everybody knows, with "What should I cut next?" (comment driver).
+- Test frames before the long run: meatball slit only showed sauce, slit mapping changed so meatballs and mozzarella are visible; BLT looked right.
