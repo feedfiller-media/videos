@@ -341,3 +341,5 @@
 - Metrics from 2026-12-20 09:59 UTC. Fully counted: burrito 4467, club sandwich 4200, italian sub 4122, cheeseburger 3857, kebab 690. Bagel 670 after ~22h and chicken sandwich 363 after ~15h, both below the 12:45 hits before them. Meatball sub and BLT not measured yet (Buffer still shows 0).
 - 12:45 stays on the strongest line, a savoury stack everybody recognises, with more red and yellow than the two weaker ones: breakfast sandwich with "Would you still eat it?" (burrito question). 19:45 uses the roll shape of the burrito, the best video of the line, but with a new see-through surface: shrimp summer roll with "What should I cut next?" (comment driver).
 - Test frames before the long run: muffin was too pale and boxy, shrimp looked like candy canes and the rice paper was overexposed; all corrected before the full render.
+- Renders checked (28.8 s with sound, knife in the first frame, cuts visible, text readable): no re-render needed.
+- Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: meatball sub and BLT sent, removed from uploads.
