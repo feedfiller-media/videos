@@ -10060,5 +10060,212 @@
         "shares": 1
       }
     ]
+  },
+  {
+    "fetchedAt": "2026-12-22T07:45:00Z",
+    "metricsUpdatedAt": "2026-12-21T09:00:29.816Z",
+    "note": "Daily run 2026-12-22 Berlin. Views keep highest known value.",
+    "posts": [
+      {
+        "postId": "6b28def730e66d73ec7c2c80",
+        "sentAt": "2026-12-21T18:47:00.815Z",
+        "fruit": "summerroll",
+        "endQuestion": "giant shrimp summer roll \ud83e\udd90 What should I cut next?",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b28def6544619e1606f6cbb",
+        "sentAt": "2026-12-21T11:46:50.921Z",
+        "fruit": "breakfastsandwich",
+        "endQuestion": "giant breakfast sandwich \ud83c\udf73 Would you still eat it?",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2790a5ba690c34a12ef9c9",
+        "sentAt": "2026-12-20T18:47:04.062Z",
+        "fruit": "blt",
+        "endQuestion": "giant BLT sandwich \ud83e\udd53 What should I cut next?",
+        "views": 357,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2790a58853afb10b1a4075",
+        "sentAt": "2026-12-20T11:46:45.364Z",
+        "fruit": "meatballsub",
+        "endQuestion": "giant meatball sub \ud83e\udd6a Could you eat all of it?",
+        "views": 442,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b263f1126775268ff39601b",
+        "sentAt": "2026-12-19T18:47:05.766Z",
+        "fruit": "chickensandwich",
+        "endQuestion": "giant crispy chicken sandwich \ud83c\udf57 What should I cut next?",
+        "views": 366,
+        "likes": 4,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b263f1126775268ff39601a",
+        "sentAt": "2026-12-19T11:46:47.351Z",
+        "fruit": "bagel",
+        "endQuestion": "giant salmon bagel \ud83e\udd6f Would you still eat it?",
+        "views": 672,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b24ebee87fe2d6a4478f352",
+        "sentAt": "2026-12-18T18:46:51.005Z",
+        "fruit": "kebab",
+        "endQuestion": "giant kebab wrap \ud83e\udd59 What should I cut next?",
+        "views": 692,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b24ebee081fd37b14b1612e",
+        "sentAt": "2026-12-18T11:46:50.688Z",
+        "fruit": "sub",
+        "endQuestion": "giant italian sub \ud83e\udd56 Could you eat all of it?",
+        "views": 4127,
+        "likes": 43,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b239b54c363a28e9466db7a",
+        "sentAt": "2026-12-17T18:47:03.907Z",
+        "fruit": "pancakes",
+        "endQuestion": "giant pancake stack \ud83e\udd5e What should I cut next?",
+        "views": 289,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b239b543e7e970c14283480",
+        "sentAt": "2026-12-17T11:47:04.873Z",
+        "fruit": "burrito",
+        "endQuestion": "giant burrito \ud83c\udf2f Would you still eat it?",
+        "views": 4472,
+        "likes": 43,
+        "comments": 0,
+        "shares": 1
+      },
+      {
+        "postId": "6b224dd1dce9e2108cf3909b",
+        "sentAt": "2026-12-16T18:47:15.634Z",
+        "fruit": "yulelog",
+        "endQuestion": "red velvet yule log \ud83c\udf84 What should I cut next?",
+        "views": 240,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b22491524731906dc72ec9e",
+        "sentAt": "2026-12-16T11:46:48.687Z",
+        "fruit": "clubsandwich",
+        "endQuestion": "giant club sandwich \ud83e\udd6a Could you eat all of it?",
+        "views": 4203,
+        "likes": 36,
+        "comments": 0,
+        "shares": 1
+      },
+      {
+        "postId": "6b20fff586ed1d8247574cc1",
+        "sentAt": "2026-12-15T18:47:13.846Z",
+        "fruit": "christmaspresent",
+        "endQuestion": "christmas present cake \ud83c\udf81 What should I cut next?",
+        "views": 237,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b20f8e1c9b6d3500d94de52",
+        "sentAt": "2026-12-15T11:46:48.112Z",
+        "fruit": "burger",
+        "endQuestion": "giant cheeseburger \ud83c\udf54 Could you eat all of it?",
+        "views": 3860,
+        "likes": 42,
+        "comments": 0,
+        "shares": 2
+      },
+      {
+        "postId": "6b1faa63cc218f1d97f92403",
+        "sentAt": "2026-12-14T18:47:18.869Z",
+        "fruit": "lamington",
+        "endQuestion": "raspberry lamington \ud83c\udf70 Would you try this?",
+        "views": 262,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b1fa642bee0e9daae30407b",
+        "sentAt": "2026-12-14T11:47:01.123Z",
+        "fruit": "strawberryicecream",
+        "endQuestion": "strawberry ice cream \ud83c\udf53 What should I cut next?",
+        "views": 283,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b1e562cbee0e9daaecb1cbb",
+        "sentAt": "2026-12-13T18:46:48.206Z",
+        "fruit": "picanha",
+        "endQuestion": "picanha steak \ud83e\udd69 What should I cut next?",
+        "views": 294,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b1e5365cc218f1d979168b6",
+        "sentAt": "2026-12-13T11:46:57.843Z",
+        "fruit": "persimmon",
+        "endQuestion": "persimmon \ud83e\udde1 Which fruit should be next?",
+        "views": 201,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b1d09ace4127730e14e62c5",
+        "sentAt": "2026-12-12T18:46:51.505Z",
+        "fruit": "bresaola",
+        "endQuestion": "bresaola \ud83e\udd69 What should I cut next?",
+        "views": 224,
+        "likes": 1,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b1d09ab6424bceeb207b37f",
+        "sentAt": "2026-12-12T11:46:49.074Z",
+        "fruit": "mango",
+        "endQuestion": "mango \ud83e\udd6d Which fruit should be next?",
+        "views": 185,
+        "likes": 8,
+        "comments": 0,
+        "shares": 0
+      }
+    ]
   }
 ]

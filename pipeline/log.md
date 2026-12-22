@@ -343,3 +343,9 @@
 - Test frames before the long run: muffin was too pale and boxy, shrimp looked like candy canes and the rice paper was overexposed; all corrected before the full render.
 - Renders checked (28.8 s with sound, knife in the first frame, cuts visible, text readable): no re-render needed.
 - Scheduled 12:45 and 19:45 in Buffer with video length detected. Cleanup: meatball sub and BLT sent, removed from uploads.
+
+## 2026-12-22
+- Nothing scheduled for today and no unused project left (remaining folders are already posted under other names), so built two new projects: giant enchilada (from burrito: corn tortilla roll smothered in red chili sauce, melted cheese, sour cream zigzag, cilantro; inside shredded chicken, red sauce, cheese, black beans, corn, onion) and giant PB&J sandwich (from blt: soft white bread with brown crust, thick peanut butter, glossy strawberry jam with fruit pieces and seeds, strawberry on a pick).
+- Metrics from 2026-12-21 09:00 UTC. Fully counted: burrito 4472, club sandwich 4203, italian sub 4127, cheeseburger 3860, kebab 692, bagel 672, chicken sandwich 366. Early: meatball sub 442 after ~21h and BLT 357 after ~14h, both clearly below burrito and sub at the same age; breakfast sandwich and summer roll not measured yet. The sandwich line seems to wear out, the roll shape (burrito, sub) is still the best.
+- 12:45 gets the enchilada: roll shape like the burrito, but almost completely red outside (red and strong is the best rule overall), with "Would you still eat it?" (burrito question). 19:45 tests a well known comfort food with a red jam layer instead of another deli sandwich: PB&J with "What should I cut next?" (comment driver).
+- Test frames before the long run: PB&J bread and peanut butter blended into one colour, crust darkened and peanut butter lightened; enchilada cheese reduced to a few melted patches on top.
