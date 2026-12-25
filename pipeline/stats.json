@@ -10681,5 +10681,212 @@
         "shares": 0
       }
     ]
+  },
+  {
+    "fetchedAt": "2026-12-25T07:45:00Z",
+    "metricsUpdatedAt": "2026-12-25T05:04:21.433Z",
+    "note": "Daily run 2026-12-25 Berlin. Views keep highest known value.",
+    "posts": [
+      {
+        "postId": "6b2cdcbd19ced2050aa2c991",
+        "sentAt": "2026-12-24T18:47:06.630Z",
+        "fruit": "passionfruit",
+        "endQuestion": "giant passion fruit 💜 Which fruit should be next?",
+        "views": 264,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2cdcbcb187c1e57cac6401",
+        "sentAt": "2026-12-24T11:46:59.781Z",
+        "fruit": "arancini",
+        "endQuestion": "giant arancini 🍙 Could you eat all of it?",
+        "views": 252,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2b84a6b381c8984ad7ce49",
+        "sentAt": "2026-12-23T18:47:06.044Z",
+        "fruit": "strudel",
+        "endQuestion": "giant cherry strudel 🍒 What should I cut next?",
+        "views": 246,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2b84a5b381c8984ad7ce40",
+        "sentAt": "2026-12-23T11:46:51.011Z",
+        "fruit": "filetmignon",
+        "endQuestion": "giant filet mignon 🥩 Could you eat all of it?",
+        "views": 307,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2a327dc6965b7093bc1dc2",
+        "sentAt": "2026-12-22T18:46:56.259Z",
+        "fruit": "pbj",
+        "endQuestion": "giant PB&J sandwich 🥜 What should I cut next?",
+        "views": 243,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2a327cff865ad6e848e78f",
+        "sentAt": "2026-12-22T11:47:08.645Z",
+        "fruit": "enchilada",
+        "endQuestion": "giant enchilada 🌶️ Would you still eat it?",
+        "views": 255,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b28def730e66d73ec7c2c80",
+        "sentAt": "2026-12-21T18:47:00.815Z",
+        "fruit": "summerroll",
+        "endQuestion": "giant shrimp summer roll 🦐 What should I cut next?",
+        "views": 228,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b28def6544619e1606f6cbb",
+        "sentAt": "2026-12-21T11:46:50.921Z",
+        "fruit": "breakfastsandwich",
+        "endQuestion": "giant breakfast sandwich 🍳 Would you still eat it?",
+        "views": 448,
+        "likes": 4,
+        "comments": 0,
+        "shares": 1
+      },
+      {
+        "postId": "6b2790a5ba690c34a12ef9c9",
+        "sentAt": "2026-12-20T18:47:04.062Z",
+        "fruit": "blt",
+        "endQuestion": "giant BLT sandwich 🥓 What should I cut next?",
+        "views": 368,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2790a58853afb10b1a4075",
+        "sentAt": "2026-12-20T11:46:45.364Z",
+        "fruit": "meatballsub",
+        "endQuestion": "giant meatball sub 🥪 Could you eat all of it?",
+        "views": 443,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b263f1126775268ff39601b",
+        "sentAt": "2026-12-19T18:47:05.766Z",
+        "fruit": "chickensandwich",
+        "endQuestion": "giant crispy chicken sandwich 🍗 What should I cut next?",
+        "views": 367,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b263f1126775268ff39601a",
+        "sentAt": "2026-12-19T11:46:47.351Z",
+        "fruit": "bagel",
+        "endQuestion": "giant salmon bagel 🥯 Would you still eat it?",
+        "views": 677,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b24ebee87fe2d6a4478f352",
+        "sentAt": "2026-12-18T18:46:51.005Z",
+        "fruit": "kebab",
+        "endQuestion": "giant kebab wrap 🥙 What should I cut next?",
+        "views": 693,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b24ebee081fd37b14b1612e",
+        "sentAt": "2026-12-18T11:46:50.688Z",
+        "fruit": "sub",
+        "endQuestion": "giant italian sub 🥖 Could you eat all of it?",
+        "views": 4139,
+        "likes": 43,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b239b54c363a28e9466db7a",
+        "sentAt": "2026-12-17T18:47:03.907Z",
+        "fruit": "pancakes",
+        "endQuestion": "giant pancake stack 🥞 What should I cut next?",
+        "views": 290,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b239b543e7e970c14283480",
+        "sentAt": "2026-12-17T11:47:04.873Z",
+        "fruit": "burrito",
+        "endQuestion": "giant burrito 🌯 Would you still eat it?",
+        "views": 4550,
+        "likes": 43,
+        "comments": 0,
+        "shares": 1
+      },
+      {
+        "postId": "6b224dd1dce9e2108cf3909b",
+        "sentAt": "2026-12-16T18:47:15.634Z",
+        "fruit": "yulelog",
+        "endQuestion": "red velvet yule log 🎄 What should I cut next?",
+        "views": 241,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b22491524731906dc72ec9e",
+        "sentAt": "2026-12-16T11:46:48.687Z",
+        "fruit": "clubsandwich",
+        "endQuestion": "giant club sandwich 🥪 Could you eat all of it?",
+        "views": 4203,
+        "likes": 36,
+        "comments": 0,
+        "shares": 1
+      },
+      {
+        "postId": "6b20fff586ed1d8247574cc1",
+        "sentAt": "2026-12-15T18:47:13.846Z",
+        "fruit": "christmaspresent",
+        "endQuestion": "christmas present cake 🎁 What should I cut next?",
+        "views": 237,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b20f8e1c9b6d3500d94de52",
+        "sentAt": "2026-12-15T11:46:48.112Z",
+        "fruit": "burger",
+        "endQuestion": "giant cheeseburger 🍔 Could you eat all of it?",
+        "views": 3863,
+        "likes": 42,
+        "comments": 0,
+        "shares": 2
+      }
+    ]
   }
 ]
