@@ -12130,5 +12130,212 @@
         "shares": 1
       }
     ]
+  },
+  {
+    "fetchedAt": "2027-01-01T07:50:00Z",
+    "metricsUpdatedAt": "2026-12-31T22:27:22.945Z",
+    "note": "Daily run 2027-01-01 Berlin. Views keep highest known value.",
+    "posts": [
+      {
+        "postId": "6b360eee6fcef7f14c6c4fc5",
+        "sentAt": "2026-12-31T18:46:54.458Z",
+        "fruit": "bowlingball",
+        "endQuestion": "red bowling ball \ud83c\udfb3 What should I cut next?",
+        "views": 238,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b360eed5871fb99d5bf4cc4",
+        "sentAt": "2026-12-31T11:46:09.836Z",
+        "fruit": "ruby",
+        "endQuestion": "ruby \ud83d\udc8e Comment your score",
+        "views": 254,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b34c18f83506ddadd2aed02",
+        "sentAt": "2026-12-30T18:47:08.812Z",
+        "fruit": "cricketball",
+        "endQuestion": "cricket ball \ud83c\udfcf What should I cut next?",
+        "views": 270,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b34c18eee76f8b08e6172cf",
+        "sentAt": "2026-12-30T11:46:55.050Z",
+        "fruit": "candle",
+        "endQuestion": "red candle \ud83d\udd6f\ufe0f Satisfying or not?",
+        "views": 256,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b336b875a6ad1030a321228",
+        "sentAt": "2026-12-29T18:47:08.550Z",
+        "fruit": "gumball",
+        "endQuestion": "gumball \ud83c\udf6c What should I cut next?",
+        "views": 279,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b336b8628d8733306f4fd2b",
+        "sentAt": "2026-12-29T11:46:50.209Z",
+        "fruit": "grape",
+        "endQuestion": "red grape \ud83c\udf47 Which fruit should be next?",
+        "views": 265,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b321a8371989f398805ba05",
+        "sentAt": "2026-12-28T18:47:03.785Z",
+        "fruit": "rubberbandball",
+        "endQuestion": "rubber band ball \ud83d\udd34 What should I cut next?",
+        "views": 244,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b321a82292e10551fc3c7ae",
+        "sentAt": "2026-12-28T11:46:54.285Z",
+        "fruit": "redcurrant",
+        "endQuestion": "red currant \ud83d\udd34 Which fruit should be next?",
+        "views": 263,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b30cae737f76de5f0d5a873",
+        "sentAt": "2026-12-27T18:46:53.882Z",
+        "fruit": "bouncyball",
+        "endQuestion": "bouncy ball \ud83d\udd34 What should I cut next?",
+        "views": 262,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b30cae63b7750b7ea5f6d5a",
+        "sentAt": "2026-12-27T11:46:53.881Z",
+        "fruit": "meatball",
+        "endQuestion": "meatball \ud83c\udf5d Could you eat all of it?",
+        "views": 273,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2f7590b240e18b87d8b877",
+        "sentAt": "2026-12-26T18:46:57.488Z",
+        "fruit": "golfball",
+        "endQuestion": "golf ball \u26f3 What should I cut next?",
+        "views": 243,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2f758f20526577bbb12355",
+        "sentAt": "2026-12-26T11:46:49.988Z",
+        "fruit": "truffle",
+        "endQuestion": "raspberry truffle \ud83c\udf6b Could you eat all of it?",
+        "views": 235,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2e313920526577bb45c461",
+        "sentAt": "2026-12-25T18:46:48.131Z",
+        "fruit": "geode",
+        "endQuestion": "amethyst geode \ud83d\udc8e What should I cut next?",
+        "views": 225,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2e2a436a8dfd2bf7b1a099",
+        "sentAt": "2026-12-25T11:46:49.533Z",
+        "fruit": "avocado",
+        "endQuestion": "avocado \ud83e\udd51 Which fruit should be next?",
+        "views": 291,
+        "likes": 2,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "postId": "6b2cdcbd19ced2050aa2c991",
+        "sentAt": "2026-12-24T18:47:06.630Z",
+        "fruit": "passionfruit",
+        "endQuestion": "passion fruit \ud83d\udc9c Which fruit should be next?",
+        "views": 271,
+        "likes": 6,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2cdcbcb187c1e57cac6401",
+        "sentAt": "2026-12-24T11:46:59.781Z",
+        "fruit": "arancini",
+        "endQuestion": "arancini \ud83c\udf59 Could you eat all of it?",
+        "views": 256,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2b84a6b381c8984ad7ce49",
+        "sentAt": "2026-12-23T18:47:06.044Z",
+        "fruit": "strudel",
+        "endQuestion": "cherry strudel \ud83c\udf52 What should I cut next?",
+        "views": 248,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2b84a5b381c8984ad7ce40",
+        "sentAt": "2026-12-23T11:46:51.011Z",
+        "fruit": "filetmignon",
+        "endQuestion": "filet mignon \ud83e\udd69 Could you eat all of it?",
+        "views": 309,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2a327dc6965b7093bc1dc2",
+        "sentAt": "2026-12-22T18:46:56.259Z",
+        "fruit": "pbj",
+        "endQuestion": "PB&J sandwich \ud83e\udd5c What should I cut next?",
+        "views": 245,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "postId": "6b2a327cff865ad6e848e78f",
+        "sentAt": "2026-12-22T11:47:08.645Z",
+        "fruit": "enchilada",
+        "endQuestion": "enchilada \ud83c\udf36\ufe0f Would you still eat it?",
+        "views": 255,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      }
+    ]
   }
 ]
